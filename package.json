@@ -1,0 +1,21 @@
+{
+  "name": "arknights-interactive-tierlist",
+  "version": "0.1.0",
+  "main": "page.tsx",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build"
+  },
+  "author": "DeltaZuluSigma",
+  "description": "An Arknights interactive tierlist and linktree",
+  "dependencies": {
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "25.3.0",
+    "@types/react": "^19.2.14"
+  }
+}
